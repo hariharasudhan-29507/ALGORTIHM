@@ -38,7 +38,7 @@ void printSolution() {
         for (int j = 1; j <= n; j++) {   // Columns
             if (x[i] == j) {
                 cout << "Q ";
-            } else 
+            } else {
                 cout << "- ";
             }
         }
